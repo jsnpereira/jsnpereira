@@ -1,59 +1,87 @@
-<h1 align="center">Hey, I'm Jeison Pereira </h1>
-<h3 align="center">QA Engineer | SDET | Java Backend Development Student</h3>
 <p align="center">
-  <a href="mailto:jsnpereira@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/jeison-pereira-sdet/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
-  <a href="https://github.com/jsnpereira-labs" target="_blank"><img src="https://img.shields.io/badge/-Learning%20Labs-181717?style=for-the-badge&logo=github&logoColor=white" target="_blank"></a>
+  <a href="README.md"><img src="https://img.shields.io/badge/English-blue?style=flat-square" alt="English" /></a>
+  <a href="README.pt-BR.md"><img src="https://img.shields.io/badge/Português-lightgrey?style=flat-square" alt="Português" /></a>
 </p>
-<div align="left">
-<legend align="left"><h3> About me</h3></legend>
-<em>
-QA Engineer with 10+ years of experience in software testing and test automation for Web, API, Cloud, and Microservices platforms.
-Strong background in Java, Selenium, Rest Assured, TestNG, Cucumber, CI/CD pipelines, and automation framework architecture.
-Experience with mobile testing, performance testing using JMeter, and modern automation tools such as Cypress and Playwright.
-Currently expanding my Backend Development skills with Java and Spring Boot, and pursuing a postgraduate degree in Data Science & Artificial Intelligence.
-</em>
-</div>
+ 
+<h1 align="center">Hi, I'm Jeison Pereira 👋</h1>
+<h3 align="center">Data Science &amp; AI Student · Java Backend Development · 10+ years in IT</h3>
+ 
+<p align="center">
+  <a href="mailto:jsnpereira@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/jeison-pereira-sdet/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/jsnpereira-sdet"><img src="https://img.shields.io/badge/SDET%20Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="SDET Profile" /></a>
+</p>
+ 
 <hr>
-<div align="left">
-<h4>Professional Experience</h4>
-<ul>
-  <li>Test Automation Architecture</li>
-  <li>API Testing & CI/CD</li>
-  <li>Web Automation with Selenium</li>
-  <li>Performance Testing with JMeter</li>
-  <li>Modern E2E Testing with Cypress & Playwright</li>
-</ul>
-<br />
-<h4>Currently Studying</h4>
-<ul>
-  <li>Backend Development with Java & Spring Boot</li>
-  <li>Database Integration with MySQL</li>
-  <li>Authentication & Authorization with Keycloak</li>
-  <li>Postgraduate studies in Data Science & Artificial Intelligence</li>
-</ul>
-
-</div>
-<div align=center>
-<h4>Tech Stack</h4>
-  <a href="https://skillicons.dev">
-   <img src="https://skillicons.dev/icons?i=java,spring,docker,selenium,maven,postman,cypress,git,aws,jenkins,kubernetes,mysql&theme=light&perline=6" />
-  </a>
-</div>
-<hr>
-<div align="left">
-<h4>📚 Learning & Study Repositories</h4>
+ 
+<h3>🙋 About me</h3>
 <p>
-Some of my older study repositories — where I practiced Java applied to test automation and backend development — are organized in a separate profile:
+I have worked in technology for more than 10 years, mostly in software quality and test automation for web applications, APIs and microservices.
+Writing Java every day also led me to backend development with Spring, so I can understand an application from end to end, from the business rules to the tests.
 </p>
-<p align="left">
-  <a href="https://github.com/jsnpereira-labs" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-jsnpereira--labs-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
+<p>
+Now I am starting a new step in my career: <strong>Data Science and Artificial Intelligence</strong>.
+I am a beginner in this field, and I am learning from the basics (Python, statistics, data analysis and machine learning).
+My IT experience helps with clean code, version control, testing and automation, but here I am really learning, and I share this journey in public.
 </p>
+<p>
+📚 Postgraduate student in <strong>Data Science and AI</strong> since July 2026.
+</p>
+ 
+<h3>🎯 What you will find here</h3>
+<ul>
+  <li><strong>Data Science &amp; AI</strong>: portfolio projects, from beginner level to more advanced studies, exploring different AI techniques and tools.</li>
+  <li><strong>Java Backend</strong>: APIs with Java and Spring Boot, MySQL database integration and authentication with Keycloak.</li>
+</ul>
+<p>
+My QA and test automation projects are in a separate profile:
+<a href="https://github.com/jsnpereira-sdet">github.com/jsnpereira-sdet</a>.
+</p>
+ 
+<h3>🗺️ Learning path</h3>
+<ul>
+  <li>Python for data analysis (Pandas, NumPy)</li>
+  <li>Statistics and exploratory data analysis</li>
+  <li>Data visualization</li>
+  <li>Machine learning with scikit-learn</li>
+  <li>SQL for data</li>
+  <li>Next steps: deep learning, NLP and generative AI</li>
+</ul>
+ 
+<h3>💼 IT experience</h3>
+<ul>
+  <li>10+ years in software quality and test automation (Web, API, Cloud and microservices)</li>
+  <li>Java, Selenium, Rest Assured, TestNG, Cucumber and test automation framework architecture</li>
+  <li>CI/CD pipelines, Docker, AWS, Jenkins and Kubernetes</li>
+  <li>Performance testing with JMeter and E2E testing with Cypress and Playwright</li>
+</ul>
+ 
+<hr>
+ 
+<div align="center">
+  <h3>🛠️ Tech stack</h3>
+  <p><strong>Data Science &amp; AI</strong></p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
+ 
+  <p><strong>Backend</strong></p>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Keycloak-4D4D4D?style=for-the-badge&logo=keycloak&logoColor=white" alt="Keycloak" />
+ 
+  <p><strong>Tools</strong></p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
 </div>
-<div align=center>
-<br />
-<br />
-<img src="github-metrics.svg" />
+ 
+<hr>
+ 
+<div align="center">
+  <img src="github-metrics.svg" alt="GitHub metrics" />
 </div>
+ 
